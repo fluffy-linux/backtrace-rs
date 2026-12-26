@@ -441,6 +441,7 @@ cfg_if::cfg_if! {
         any(unix, all(windows, target_env = "gnu")),
         not(target_vendor = "uwp"),
         not(target_os = "emscripten"),
+        not(target_arch = "wasm64"),
         any(not(backtrace_in_libstd), feature = "backtrace"),
     ))] {
         mod gimli;

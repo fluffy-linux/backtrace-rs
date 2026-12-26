@@ -175,6 +175,7 @@ cfg_if::cfg_if! {
             all(
                 unix,
                 not(target_os = "emscripten"),
+                not(target_arch = "wasm64"),
                 not(all(target_os = "ios", target_arch = "arm")),
             ),
             all(
